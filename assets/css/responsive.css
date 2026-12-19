@@ -653,7 +653,11 @@
   }
 
   .banner-section.style-two .banner-carousel .slide-item {
-    padding: 100px 0px 120px 0px;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    height: clamp(520px, 82vh, 640px);
+    padding: 70px 0px;
   }
 
   .service-style-two .outer-container .bg-layer {
