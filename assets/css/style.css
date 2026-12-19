@@ -219,11 +219,32 @@
  }
 
  .handle-preloader .animation-preloader .spinner {
-   animation: spinner 1s infinite linear;
+   position: relative;
+   display: flex;
+   align-items: center;
+   justify-content: center;
    border-radius: 50%;
    height: 150px;
    margin: 0 auto 45px auto;
    width: 150px;
+ }
+
+ .handle-preloader .animation-preloader .spinner:before {
+   position: absolute;
+   inset: 0;
+   border: 3px solid rgba(255, 255, 255, 0.18);
+   border-top-color: rgba(255, 255, 255, 0.5);
+   border-radius: 50%;
+   content: '';
+   animation: spinner 1s infinite linear;
+ }
+
+ .handle-preloader .animation-preloader .spinner img {
+   position: relative;
+   z-index: 1;
+   display: block;
+   width: 75%;
+   height: auto;
  }
 
  .handle-preloader .animation-preloader .txt-loading {
@@ -295,10 +316,6 @@
  .handle-preloader .animation-preloader .txt-loading .letters-loading {}
 
  .handle-preloader .animation-preloader .txt-loading .letters-loading:before {}
-
- .handle-preloader .animation-preloader .spinner {
-   border-top-color: rgba(255, 255, 255, 0.5);
- }
 
  /* AnimaciÃ³n del preloader */
  @keyframes spinner {
